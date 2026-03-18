@@ -1,4 +1,4 @@
-# 🔍 API Sentinel (API 哨兵)
+# 🔍 AI API Sentinel (AI API 哨兵)
 
 **检测 AI API 中转站是否偷梁换柱的命令行工具**
 
@@ -101,25 +101,6 @@ api-sentinel compare \
    置信度: 92%
    建议: 立即停止使用该中转站，或联系服务商质询
 ```
-
-## 支持的模型 / Supported Models
-
-### Anthropic Claude
-- claude-opus-4-20250514
-- claude-sonnet-4-20250514
-- claude-haiku-4-5-20251001
-
-### OpenAI
-- gpt-4o / gpt-4o-mini
-- gpt-4-turbo / gpt-3.5-turbo
-- o1 / o1-mini / o3-mini
-
-### Google (via OpenAI-compatible API)
-- gemini-2.0-flash / gemini-2.5-pro
-
-### 图像生成模型
-- dall-e-3
-- nanobananapro-4k (Gemini 3 Pro Image)
 
 ## 项目结构 / Structure
 
